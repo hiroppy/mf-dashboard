@@ -23,12 +23,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@1password/sdk": "0.5.0",
+    "@1password/sdk": "0.6.0",
     "@mf-dashboard/analytics": "workspace:*",
     "@mf-dashboard/date-utils": "workspace:*",
     "@mf-dashboard/db": "workspace:*",
     "@mf-dashboard/meta": "workspace:*",
-    "@slack/web-api": "8.2.0",
+    "@slack/web-api": "8.6.0",
     "drizzle-orm": "catalog:",
     "playwright": "catalog:",
     "tsx": "4.23.15"
