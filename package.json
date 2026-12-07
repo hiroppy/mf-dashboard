@@ -30,7 +30,7 @@
     "oxlint": "1.87.0",
     "oxlint-tsgolint": "7.0.2009",
     "tsx": "4.23.15",
-    "turbo": "2.11.13"
+    "turbo": "2.11.14"
   },
   "packageManager": "pnpm@12.26.0"
 }
