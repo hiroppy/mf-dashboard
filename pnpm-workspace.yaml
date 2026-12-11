@@ -22,7 +22,7 @@ minimumReleaseAgeExclude:
 
 catalog:
   "@libsql/client": 0.18.0
-  "@types/node": 26.6.11
+  "@types/node": 26.6.12
   "@vitest/browser-playwright": 5.1.2
   drizzle-orm: 0.45.4
   playwright: 1.65.2
