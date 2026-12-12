@@ -20,7 +20,7 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@ai-sdk/react": "4.0.199",
+    "@ai-sdk/react": "4.0.200",
     "@base-ui/react": "1.8.0",
     "@mf-dashboard/analytics": "workspace:*",
     "@mf-dashboard/date-utils": "workspace:*",
@@ -44,9 +44,9 @@
   "devDependencies": {
     "@axe-core/playwright": "4.13.0",
     "@playwright/test": "1.65.2",
-    "@storybook/addon-a11y": "11.0.3",
-    "@storybook/addon-vitest": "11.0.3",
-    "@storybook/nextjs-vite": "11.0.3",
+    "@storybook/addon-a11y": "11.0.4",
+    "@storybook/addon-vitest": "11.0.4",
+    "@storybook/nextjs-vite": "11.0.4",
     "@tailwindcss/postcss": "4.3.5",
     "@testing-library/react": "16.3.3",
     "@types/node": "catalog:",
@@ -58,7 +58,7 @@
     "jsdom": "31.0.1",
     "playwright": "catalog:",
     "playwright-core": "catalog:",
-    "storybook": "11.0.3",
+    "storybook": "11.0.4",
     "tailwindcss": "4.3.5",
     "typescript": "catalog:",
     "vite": "8.3.4",
