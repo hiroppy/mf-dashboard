@@ -372,8 +372,8 @@ importers:
         specifier: 0.99.0
         version: 0.99.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@streamdown/cjk':
-        specifier: 1.0.6
-        version: 1.0.6(@types/mdast@4.0.4)(micromark-util-types@2.0.2)(micromark@4.0.2(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2)(unified@11.0.5)
+        specifier: 1.0.7
+        version: 1.0.7(@types/mdast@4.0.4)(micromark-util-types@2.0.2)(micromark@4.0.2(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2)(unified@11.0.5)
       ai:
         specifier: 7.1.5
         version: 7.1.5(zod@4.6.7)
@@ -3037,8 +3037,8 @@ packages:
       react-docgen-typescript:
         optional: true
 
-  '@streamdown/cjk@1.0.6':
-    resolution: {integrity: sha512-pkkmNfayYy/Y6WegUb2Ixz6W9N9cKAZsaL96F3F26L6Z9PbQ7icMPzeASHpbu8QRJ1oXfr6EfQaGwGmsKo3f9w==}
+  '@streamdown/cjk@1.0.7':
+    resolution: {integrity: sha512-nw9kWYxbhoFGxscFpVmKQPXg52m7XPcenVDDEwZrdhBM+paNhhJpxfb0Ntns+vX+zkweClqF6aPRlwKQjDPuZw==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
@@ -7277,7 +7277,7 @@ snapshots:
       '@types/react': 19.3.3
       '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
-  '@streamdown/cjk@1.0.6(@types/mdast@4.0.4)(micromark-util-types@2.0.2)(micromark@4.0.2(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2)(unified@11.0.5)':
+  '@streamdown/cjk@1.0.7(@types/mdast@4.0.4)(micromark-util-types@2.0.2)(micromark@4.0.2(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2)(unified@11.0.5)':
     dependencies:
       mdast-util-gfm-autolink-literal: 2.1.2
       react: 19.3.1
