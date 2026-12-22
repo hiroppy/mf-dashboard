@@ -22,12 +22,12 @@
     "generate:demo-insights": "DB_PATH=../../data/demo.db tsx --env-file=../../.env scripts/generate-demo-insights.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.125",
-    "@ai-sdk/google": "4.0.146",
-    "@ai-sdk/openai": "4.0.141",
+    "@ai-sdk/anthropic": "4.0.127",
+    "@ai-sdk/google": "4.0.148",
+    "@ai-sdk/openai": "4.0.143",
     "@mf-dashboard/date-utils": "workspace:*",
     "@mf-dashboard/db": "workspace:*",
-    "ai": "7.1.15",
+    "ai": "7.1.17",
     "zod": "4.6.7"
   },
   "devDependencies": {
