@@ -27,7 +27,7 @@
     "@ai-sdk/openai": "4.0.143",
     "@mf-dashboard/date-utils": "workspace:*",
     "@mf-dashboard/db": "workspace:*",
-    "ai": "7.1.17",
+    "ai": "7.1.18",
     "zod": "4.6.7"
   },
   "devDependencies": {
