@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "tsdown": "0.23.12",
+    "tsdown": "0.23.13",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
