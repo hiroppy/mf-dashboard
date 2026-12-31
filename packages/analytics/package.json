@@ -23,11 +23,11 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "4.0.129",
-    "@ai-sdk/google": "4.0.149",
+    "@ai-sdk/google": "4.0.150",
     "@ai-sdk/openai": "4.0.145",
     "@mf-dashboard/date-utils": "workspace:*",
     "@mf-dashboard/db": "workspace:*",
-    "ai": "7.1.21",
+    "ai": "7.1.23",
     "zod": "4.6.7"
   },
   "devDependencies": {
